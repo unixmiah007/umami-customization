@@ -1,0 +1,27 @@
+post_api.admin_home:
+  path: '/admin/config/post-api'
+  defaults:
+    _title: 'Post API'
+    _controller: '\Drupal\system\Controller\SystemController::systemAdminMenuBlockPage'
+  requirements:
+    _permission: 'access post api queue ui'
+  options:
+    _admin_route: TRUE
+post_api.admin_queue:
+  path: '/admin/config/post-api/queue'
+  defaults:
+    _form: '\Drupal\post_api\Form\PostApiQueueForm'
+    _title: 'Post API Queue'
+  requirements:
+    _permission: 'access post api queue ui'
+  options:
+    _admin_route: TRUE
+post_api.admin_settings:
+  path: '/admin/config/post-api/config'
+  defaults:
+    _form: '\Drupal\post_api\Form\PostApiSettingsForm'
+    _title: 'Post API Settings'
+  requirements:
+    _permission: 'administer post api settings'
+  options:
+    _admin_route: TRUE

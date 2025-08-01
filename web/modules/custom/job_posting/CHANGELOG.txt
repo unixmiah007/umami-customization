@@ -1,0 +1,41 @@
+// $Id: CHANGELOG.txt,v 1.5.2.11 2009/08/11 17:00:03 gmarus Exp $
+
+job_posting 5.x-1.x-dev, 2009-08-11
+- #537038 by gmarus: added support for Views module. Credit to drupal user gains
+  who provided working patch.
+
+job_posting 5.x-1.x-dev, 2009-02-17
+- #374383 by gmarus: fixed bug whereby postgresql users would get an error on
+  installation due to incorrect sql when the supplemental country lookup table
+  is inserted. Credit to ccurvey for report and remedy.
+
+job_posting 5.x-1.x-dev, 2008-10-15
+- #321636 by gmarus: fixed bug preventing use of WYSIWIG module with job_posting
+  description field. Credit to rheenen for report and remedy.
+
+job_posting 5.x-1.x-dev, 2008-10-09
+- fixed bug that was preventing proper sender header from being populated during
+  application email-processing
+
+job_posting 5.x-1.x-dev, 2008-07-13
+- fixed bug that was leading to improper schema insert on install
+
+job_posting 5.x-1.x-dev, 2008-07-10
+- fixed bug whereby an attached file in job posting application form was being
+  truncated on display in recipient's email client if it contained a space
+
+job_posting 5.x-1.x-dev, 2008-07-09
+- #272312 by gmarus: added ability to enable/disable job application processing
+  for each job posting node on create/edit
+- added a warning in README.txt to alert users of a potential problem using
+  PHP 4 as a result of discussion at http://drupal.org/node/278778
+
+job_posting 5.x-1.x-dev, 2008-05-23
+-----------------------------------
+- #261970 by gmarus: fixed overzealous tag stripping in node description field
+- reworked remaining node field filtering by removing unnecessary calls to
+  check_plain() that were cause output display issues
+
+job_posting 5.x-1.0, 2008-05-06
+-------------------------------
+Initial release (backported to 5.x using 6.x-1.x-dev)

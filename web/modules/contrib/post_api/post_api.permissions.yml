@@ -1,0 +1,6 @@
+administer post api settings:
+  title: 'Administer Post API settings.'
+  description: 'Check Post API settings and control queue execution trigger.'
+access post api queue ui:
+  title: 'View Post API queue.'
+  description: 'View and perform operations on the Post API queue.'

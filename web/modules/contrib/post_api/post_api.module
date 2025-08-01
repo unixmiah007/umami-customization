@@ -1,0 +1,50 @@
+<?php
+
+/**
+ * @file
+ * Contains post_api.module.
+ */
+
+use Drupal\Component\Utility\Html;
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function post_api_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.post_api':
+      $text = file_get_contents(__DIR__ . '/README.md');
+      if (!\Drupal::moduleHandler()->moduleExists('markdown')) {
+        return '<pre>' . Html::escape($text) . '</pre>';
+      }
+      else {
+        // Use the Markdown filter to render the README.
+        $filter_manager = \Drupal::service('plugin.manager.filter');
+        $settings = \Drupal::configFactory()->get('markdown.settings')->getRawData();
+        $config = ['settings' => $settings];
+        $filter = $filter_manager->createInstance('markdown', $config);
+        return $filter->process($text, 'en');
+      }
+  }
+  return NULL;
+}
+
+/**
+ * Implements hook_cron().
+ */
+function post_api_cron() {
+  $config = \Drupal::config('post_api.settings');
+  $pause_cron_processing = $config->get('pause_cron_processing');
+
+  if (!$pause_cron_processing) {
+    // Process post_api_queue.
+    // Note, the queue is processed via hook_cron instead of QueueWorker Cron
+    // annotation intentionally, so as to produce readable and concise summary
+    // of processed items, instead of logging each item individually.
+    // @todo Add config setting for granular logging.
+    $queue_manager = \Drupal::service('plugin.manager.queue_worker');
+    $queue_worker = $queue_manager->createInstance('post_api_queue');
+    $queue_worker->processQueue();
+  }
+}

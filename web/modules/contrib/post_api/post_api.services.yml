@@ -1,0 +1,7 @@
+services:
+  post_api.add_to_queue:
+    class: Drupal\post_api\Service\AddToQueue
+    arguments: ['@queue', '@config.factory']
+  post_api.request:
+    class: Drupal\post_api\Service\Request
+    arguments: ['@http_client', '@logger.factory']

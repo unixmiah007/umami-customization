@@ -1,0 +1,433 @@
+# $Id: nl.po,v 1.1.4.2 2008/07/15 22:59:51 gmarus Exp $
+#
+# Dutch translation of Drupal (general)
+# Copyright 2008 ainigma32 <ainigma32@yahoo.com>
+# Generated from files:
+#  job-posting-node.tpl.php,v 1.2 2008/05/01 20:11:10 gmarus
+#  job_posting.module,v 1.9.2.6 2008/07/10 16:08:07 gmarus
+#  job_posting.info,v 1.3.2.1 2008/05/06 23:10:55 gmarus
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: job_posting 5.x\n"
+"POT-Creation-Date: 2008-07-13 11:56+0200\n"
+"PO-Revision-Date: 2008-07-13 11:56+0200\n"
+"Last-Translator: ainigma32 <ainigma32@yahoo.com>\n"
+"Language-Team: Dutch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: job-posting-node.tpl.php:24 job_posting.module:885
+msgid "Reference: "
+msgstr "Referentie: "
+
+#: job-posting-node.tpl.php:30 job_posting.module:888
+msgid "Location: "
+msgstr "Lokatie: "
+
+#: job-posting-node.tpl.php:37 job_posting.module:892
+msgid "Employer: "
+msgstr "Werkgever: "
+
+#: job-posting-node.tpl.php:44 job_posting.module:896
+msgid "Application deadline: "
+msgstr "Sollicitatie deadline: "
+
+#: job-posting-node.tpl.php:52 job_posting.module:903
+msgid "Contact: "
+msgstr "Contactpersoon: "
+
+#: job-posting-node.tpl.php:59 job_posting.module:907
+msgid "Url: "
+msgstr "Url: "
+
+#: job_posting.module:24 job_posting.info:0
+msgid "Job Posting"
+msgstr "Vacatures"
+
+#: job_posting.module:26
+msgid "Create a job posting announcement."
+msgstr "Vacature aankondiging aanmaken."
+
+#: job_posting.module:28
+msgid "Position"
+msgstr "Functie"
+
+#: job_posting.module:30
+msgid "Description"
+msgstr "Beschrijving"
+
+#: job_posting.module:74;752;780
+msgid "Current jobs"
+msgstr "Huidige vacatures"
+
+#: job_posting.module:81
+msgid "Job posting settings"
+msgstr "Vacature instellingen"
+
+#: job_posting.module:94;860
+msgid "Submit an application"
+msgstr "Stuur een sollicitatie"
+
+#: job_posting.module:117
+msgid "Job reference number prefix"
+msgstr "Vacature referentie voorvoegsel"
+
+#: job_posting.module:118
+msgid "Enter a text string to be used as a prefix for identifying\n      each job posting. The full reference id is a combination of this prefix and\n      the job posting node id number (e.g. JOB33)."
+msgstr "Geef een karakterreeks in die als voorvoegsel voor elke vacature gebruikt kan worden. De volledige referentie bestaat uit een combinatie van dit voorvoegsel en het nummer van de vacature (bijv. VACATURE33)."
+
+#: job_posting.module:127
+msgid "Job posting sort order"
+msgstr "Vacature sorteer volgorde"
+
+#: job_posting.module:128
+msgid "Choose whether you want job posting lists sorted by\n      the newest first or oldest first."
+msgstr "Kies of u de vacatures met de nieuwste boven of de oudste boven wilt sorteren."
+
+#: job_posting.module:130
+msgid "Newest first"
+msgstr "Nieuwste eerst"
+
+#: job_posting.module:130
+msgid "Oldest first"
+msgstr "Oudste eerst"
+
+#: job_posting.module:137
+msgid "Job posting summaries per page"
+msgstr "Vacature samenvattingen per pagina"
+
+#: job_posting.module:138
+msgid "Enter the number of job posting summaries to show on the\n      job listing pages."
+msgstr "Geef het aantal vacature samenvattingen op dat getoond moet worden op de vacature overzicht pagina's."
+
+#: job_posting.module:145
+msgid "Save"
+msgstr "Opslaan"
+
+#: job_posting.module:158
+msgid "Per page limit must be a number greater than zero."
+msgstr "Aantal per pagina moet een getal groter dan 0 zijn."
+
+#: job_posting.module:163
+msgid "Reference prefix must be an alphabetic string."
+msgstr "Referentie voorvoegsel moet een alfabetische karakterreeks zijn."
+
+#: job_posting.module:179
+msgid "Settings have been saved."
+msgstr "Instellingen zijn opgeslagen."
+
+#: job_posting.module:189
+msgid "--"
+msgstr "--"
+
+#: job_posting.module:213
+msgid "Required"
+msgstr "Vereist"
+
+#: job_posting.module:214
+msgid "These fields are required and comprise the minimum\n      information needed to handle job posting display and processing."
+msgstr "Deze velden zijn vereist en vormen de minimale informatie die nodig is om vacatures te tonen en verwerken."
+
+#: job_posting.module:222
+msgid "Provide the job title or position"
+msgstr "Geef de vacature naam of functie in"
+
+#: job_posting.module:232
+msgid "Provide detailed description for this job posting"
+msgstr "Geef de vacature naam of functie in"
+
+#: job_posting.module:241
+msgid "Email address"
+msgstr "E-mailadres"
+
+#: job_posting.module:242
+msgid "Provide a valid employer email address. This address \n      is not displayed in postings but is used as the destination address for\n      job application processing so it must be valid."
+msgstr "Geef een geldig werkgever e-mailadres in. Dit adres wordt niet bij vacatures getoond maar wordt gebruikt als bestemming voor sollicitaties en moet dus geldig zijn."
+
+#: job_posting.module:252
+msgid "Application processing"
+msgstr "Sollicitatie verwerking"
+
+#: job_posting.module:253
+msgid "Choose whether you want job application processing\n      to be enabled for this job posting. Enabled nodes provide applicants\n      with a link for applying to a particular job by email. Pick disabled if\n      you'd prefer to provide the posting as 'information only'."
+msgstr "Kies of u de sollicitatie verwerking in wilt schakelen voor deze vacature. Indien ingeschakeld wordt een link getoond waarmee sollicitanten per e-mail kunnen solliciteren. Kies uitgeschakeld als u de vacature alleen 'ter informatie' wilt gebruiken."
+
+#: job_posting.module:257
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+#: job_posting.module:257
+msgid "Disabled"
+msgstr "Uitgeschakeld"
+
+#: job_posting.module:264
+msgid "Expires"
+msgstr "Vervalt"
+
+#: job_posting.module:265
+msgid "Choose whether you want this job posting to have an\n      application deadline associated with it. Expiring nodes are automatically \n      de-activated and purged from display views once the specified deadline \n      passes. Pick false if you want this posting to remain active until manually \n      removed."
+msgstr "Kies of u een deadline aan deze vacature wilt verbinden. Vervallen nodes worden automatisch gedeactiveerd en niet meer getoond zodra de deadline verloopt. Kies onwaar als u deze vacature actief wilt laten blijven totdat u de vacature handmatig verwijdert."
+
+#: job_posting.module:270
+msgid "True"
+msgstr "Waar"
+
+#: job_posting.module:270
+msgid "False"
+msgstr "Onwaar"
+
+#: job_posting.module:277
+msgid "Application deadline"
+msgstr "Sollicitatie deadline"
+
+#: job_posting.module:278
+msgid "Set an application deadline for this posting, unless\n      you chose 'false' for the 'expires' field listed above (in which case\n      these fields are ignored). This value is used to determine the amount \n      of time remaining before the posting will be removed from list/block views \n      and hence, no longer eligible for job application processing."
+msgstr "Stel een sollicitatie deadline in voor deze vacature, tenzij u 'onwaar' kiest in het 'vervalt' veld hierboven (in dat geval worden deze velden genegeerd). Deze waarde wordt gebruikt om te bepalen hoeveel tijd er resteert voordat de vacature van het blok wordt verwijderd en daardoor, niet langer meer in aanmerking komt voor sollicitatie verwerking."
+
+#: job_posting.module:287
+msgid "Deadline date"
+msgstr "Deadline datum"
+
+#: job_posting.module:288
+msgid "Set the deadline date."
+msgstr "Stel de deadline datum in."
+
+#: job_posting.module:310
+msgid "Deadline hour"
+msgstr "Deadline uur"
+
+#: job_posting.module:311
+msgid "Set the deadline hour of day."
+msgstr "Stel het deadline uur in."
+
+#: job_posting.module:323
+msgid "Optional"
+msgstr "Optioneel"
+
+#: job_posting.module:324
+msgid "These fields are optional and not needed for application\n      processing. Any empty fields will be omitted from display."
+msgstr "Deze velden zijn optioneel en niet nodig voor sollicitatie verwerking. Lege velden worden weggelaten uit de display."
+
+#: job_posting.module:330
+msgid "Location"
+msgstr "Lokatie"
+
+#: job_posting.module:331
+msgid "The geographical location associated with this job posting."
+msgstr "De geografische lokatie van deze vacature."
+
+#: job_posting.module:336
+msgid "City"
+msgstr "Stad"
+
+#: job_posting.module:337
+msgid "Provide the city location for this job posting"
+msgstr "Geef de stad voor deze vacature in"
+
+#: job_posting.module:344
+msgid "State/Province"
+msgstr "Staat/Provincie"
+
+#: job_posting.module:345
+msgid "Provide the state or province location for this job posting"
+msgstr "Geef de staat of provincie voor deze vacature in"
+
+#: job_posting.module:352
+msgid "Country"
+msgstr "Land"
+
+#: job_posting.module:353
+msgid "Select the country location for this job posting"
+msgstr "Selecteer het land voor deze vacature"
+
+#: job_posting.module:361
+msgid "Employer"
+msgstr "Werkgever"
+
+#: job_posting.module:362
+msgid "The person or organization sponsoring this job posting."
+msgstr "De persoon of organisatie die deze vacature sponsoren."
+
+#: job_posting.module:367
+msgid "Name"
+msgstr "Naam"
+
+#: job_posting.module:368
+msgid "Enter the employer or organization name or leave blank\n      if the site only supports its own job listings"
+msgstr "Geef de werkgeversnaam of laat leeg als de site alleen eigen vacatures ondersteund"
+
+#: job_posting.module:376
+msgid "Website url"
+msgstr "Website adres"
+
+#: job_posting.module:377
+msgid "Supply a valid website url for the employer"
+msgstr "Geef een geldig adres voor de website van de werkgever"
+
+#: job_posting.module:384
+msgid "Contact person"
+msgstr "Contactpersoon"
+
+#: job_posting.module:385
+msgid "Supply the name of the employer contact person \n      related to the job posting"
+msgstr "Geef de naam in van de contactpersoon van de werkgever die aan de vacature is gekoppeld"
+
+#: job_posting.module:407
+msgid "Deadline date must be set \n        for some time in the future."
+msgstr "Deadline datum moet in de toekomst liggen."
+
+#: job_posting.module:417
+msgid "Deadline hour must be set \n        for some time in the future."
+msgstr "Deadline uur moet in de toekomst liggen."
+
+#: job_posting.module:424
+msgid "That email address does not \n        appear to be valid."
+msgstr "Het e-mailadres lijkt ongeldig te zijn."
+
+#: job_posting.module:431
+msgid "The website address you provided must be in\n        proper url format (e.g. http://www.example.com)"
+msgstr "Het website adres dat u ingaf moet in het juiste format worden ingegeven (bijv. http://www.example.com)"
+
+#: job_posting.module:472
+msgid "The application deadline for this job posting has passed. \n        Although you can still view the information no new applications for\n        this job are currently being accepted."
+msgstr "De sollicitatie deadline voor deze vacature is verlopen. Hoewel u de informatie nog kunt zien worden er geen sollicitaties meer geaccepteerd."
+
+#: job_posting.module:511
+msgid "Title"
+msgstr "Titel"
+
+#: job_posting.module:512
+msgid "@title (@reference)"
+msgstr "@title (@reference)"
+
+#: job_posting.module:517
+msgid "Applicant"
+msgstr "Sollicitant"
+
+#: job_posting.module:523
+msgid "Cover letter"
+msgstr "Sollicitatiebrief"
+
+#: job_posting.module:524
+msgid "@coverletter"
+msgstr "@coverletter"
+
+#: job_posting.module:527
+msgid "Enter your introductory covering letter."
+msgstr "Voer uw sollicitatiebrief in."
+
+#: job_posting.module:533
+msgid "Attach resume"
+msgstr "Voeg CV toe"
+
+#: job_posting.module:534
+msgid "Choose a resume file to upload along with your \n      covering letter. The attached file can only use the following \n      extensions (txt doc pdf) and must be less than 1MB in size."
+msgstr "Kies een CV bestand om te uploaden samen met uw sollicitatiebrief. Het bijgevoegde bestand moet een van volgende extensies hebben (txt doc pdf) en kleiner dan 1MB in grootte zijn."
+
+#: job_posting.module:539
+msgid "Send"
+msgstr "Versturen"
+
+#: job_posting.module:581
+msgid "That file exceeds 1M in size."
+msgstr "Het bestand is groter dan 1MB."
+
+#: job_posting.module:584
+msgid "That file is empty."
+msgstr "Het bestand is leeg."
+
+#: job_posting.module:590
+msgid "Only the following file extensions are permitted: txt pdf doc"
+msgstr "Alleen de extensies txt pdf en doc zijn toegestaan"
+
+#: job_posting.module:609;666
+msgid "!message"
+msgstr "!message"
+
+#: job_posting.module:612
+msgid "!subject"
+msgstr "!subject"
+
+#: job_posting.module:640
+msgid "Your application has been submitted. Thank you."
+msgstr "Uw sollicitatie is verstuurd. Dank u."
+
+#: job_posting.module:644
+msgid "A confirmation message has been sent to "
+msgstr "Een bevestiging is gestuurd naar "
+
+#: job_posting.module:758
+msgid "Number of job postings to display"
+msgstr "Aantal te tonen vacatures"
+
+#: job_posting.module:785;807
+msgid "No job postings to display"
+msgstr "Geen vacatures om weer te geven"
+
+#: job_posting.module:848
+msgid "CLOSED"
+msgstr "GESLOTEN"
+
+#: job_posting.module:867
+msgid "<a href=\"@login\">Login</a> or <a href=\"@register\">register</a> to submit an application"
+msgstr "<a href=\"@login\">Login</a> of <a href=\"@register\">schrijf je in</a> om te solliciteren"
+
+#: job_posting.module:873
+msgid "<a href=\"@login\">Login</a> to submit an application"
+msgstr "<a href=\"@login\">Login</a> om te solliciteren"
+
+#: job_posting.module:932
+msgid "More jobs"
+msgstr "Meer vacatures"
+
+#: job_posting.module:932
+msgid "View more job postings"
+msgstr "Bekijk meer vacatures"
+
+#: job_posting.module:1045
+msgid "1 week "
+msgid_plural "@count weeks "
+msgstr[0] "1 week "
+msgstr[1] "@count weken "
+
+#: job_posting.module:1049
+msgid " 1 day "
+msgid_plural " @count days "
+msgstr[0] " 1 dag "
+msgstr[1] " @count dagen "
+
+#: job_posting.module:1053
+msgid " 1 hour "
+msgid_plural " @count hours "
+msgstr[0] " 1 uur "
+msgstr[1] " @count uren "
+
+#: job_posting.module:1057
+msgid " 1 minute"
+msgid_plural " @count minutes"
+msgstr[0] " 1 minuut "
+msgstr[1] " @count minuten"
+
+#: job_posting.module:41
+msgid "create job posting"
+msgstr "maak vacature aan"
+
+#: job_posting.module:42
+msgid "edit job posting"
+msgstr "wijzig vacature"
+
+#: job_posting.module:43
+msgid "edit own job posting"
+msgstr "wijzig eigen vacature"
+
+#: job_posting.module:0
+msgid "job_posting"
+msgstr "job_posting"
+
+#: job_posting.info:0
+msgid "Lightweight module for the creation of job posting nodes and basic job application processing"
+msgstr "Lichtgewicht module voor het aanmaken van vacatures en basale sollicitatie verwerking"

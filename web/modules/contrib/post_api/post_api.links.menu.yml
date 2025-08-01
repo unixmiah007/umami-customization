@@ -1,0 +1,15 @@
+post_api.admin_home:
+  title: Post API
+  description: 'Post API Administration.'
+  route_name: post_api.admin_home
+  parent: system.admin_config_services
+post_api.admin_queue:
+  title: Queue
+  description: 'Review and process Post API Queue on demand.'
+  route_name: post_api.admin_queue
+  parent: post_api.admin_home
+post_api.admin_settings:
+  title: Settings
+  description: 'Post API settings.'
+  route_name: post_api.admin_settings
+  parent: post_api.admin_home

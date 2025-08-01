@@ -1,0 +1,10 @@
+name: 'Post API'
+type: module
+description: 'Developer tools to support POST requests to external endpoints for any data queued via Queue API.'
+core_version_requirement: ^10.1 || ^11
+package: 'Custom'
+
+# Information added by Drupal.org packaging script on 2025-02-25
+version: '2.0.6'
+project: 'post_api'
+datestamp: 1740454795

@@ -1,0 +1,353 @@
+<?php    
+// $Id: job_posting.install,v 1.2.2.4 2009/02/17 17:52:12 gmarus Exp $
+    
+/**
+ * @file job_posting.install
+ * installation of auxiliary schema for job posting nodes
+ * 
+ * @ingroup job_posting
+ */
+    
+/**
+ * Implementation of hook_install()
+ */
+function job_posting_install() {
+  switch ($GLOBALS['db_type']) {
+    case 'mysql':
+    case 'mysqli':
+      // job_posting table
+      db_query("CREATE TABLE {job_posting} (
+        nid int(10) unsigned NOT NULL default '0',
+        vid int(10) unsigned NOT NULL default '0',
+        city varchar(64) NOT NULL default '',
+        state varchar(64) NOT NULL default '',
+        cid int(10) unsigned NOT NULL default '0',
+        employer varchar(64) NOT NULL default '',
+        website varchar(64) NOT NULL default '',
+        contact varchar(64) NOT NULL default '',
+        email varchar(64) NOT NULL default '',
+        deadline int(10) unsigned NOT NULL default '0',
+        expires tinyint(1) unsigned NOT NULL default '1',
+        applink tinyint(1) unsigned NOT NULL default '1',
+        PRIMARY KEY (nid ,vid),
+        KEY nid (nid)
+        ) TYPE=MyISAM /*!40100 DEFAULT CHARACTER SET utf8 */;"
+      );
+      // job_posting_country table
+      db_query("CREATE TABLE {job_posting_country} (
+        cid int(10) unsigned NOT NULL auto_increment,
+        name varchar(64) NOT NULL default '',
+        PRIMARY KEY (cid)
+        ) TYPE=MyISAM /*!40100 DEFAULT CHARACTER SET utf8 */;"
+      );
+      break;
+    case 'pgsql':
+      db_query("CREATE TABLE {job_posting} (
+        nid int(10) NOT NULL default '0',
+        vid int(10) NOT NULL default '0',
+        city varchar(64) NOT NULL default '',
+        state varchar(64) NOT NULL default '',
+        cid int(10) NOT NULL default '0',
+        employer varchar(64) NOT NULL default '',
+        website varchar(64) NOT NULL default '',
+        contact varchar(64) NOT NULL default '',
+        email varchar(64) NOT NULL default '',
+        deadline int(10) NOT NULL default '0',
+        expires boolean NOT NULL default '1',
+        applink boolean NOT NULL default '1',
+        PRIMARY KEY (nid ,vid)
+        );"
+      );
+      db_query("CREATE TABLE {job_posting} (
+        cid serial,
+        name varchar(64) NOT NULL default '',
+        PRIMARY KEY (cid)
+        );"
+      );
+  }
+  // load up country data
+  db_query("INSERT INTO {job_posting_country} (name) VALUES
+        ('Afghanistan'),
+        ('Albania'),
+        ('Algeria'),
+        ('American Samoa'),
+        ('Andorra'),
+        ('Angola'),
+        ('Anguilla'),
+        ('Antarctica'),
+        ('Antigua and Barbuda'),
+        ('Argentina'),
+        ('Armenia'),
+        ('Aruba'),
+        ('Australia'),
+        ('Austria'),
+        ('Azerbaijan'),
+        ('Bahamas'),
+        ('Bahrain'),
+        ('Bangladesh'),
+        ('Barbados'),
+        ('Belarus'),
+        ('Belgium'),
+        ('Belize'),
+        ('Benin'),
+        ('Bermuda'),
+        ('Bhutan'),
+        ('Bolivia'),
+        ('Bosnia and Herzegovina'),
+        ('Botswana'),
+        ('Bouvet Island'),
+        ('Brazil'),
+        ('British Indian Ocean Territory'),
+        ('Brunei'),
+        ('Bulgaria'),
+        ('Burkina Faso'),
+        ('Burundi'),
+        ('Cambodia'),
+        ('Cameroon'),
+        ('Canada'),
+        ('Cape Verde'),
+        ('Cayman Islands'),
+        ('Central African Republic'),
+        ('Chad'),
+        ('Chile'),
+        ('China'),
+        ('Christmas Island'),
+        ('Cocos (Keeling) Islands'),
+        ('Colombia'),
+        ('Comoros'),
+        ('Congo'),
+        ('Congo, The Democratic Republic of the'),
+        ('Cook Islands'),
+        ('Costa Rica'),
+        ('Côte d’Ivoire'),
+        ('Croatia'),
+        ('Cuba'),
+        ('Cyprus'),
+        ('Czech Republic'),
+        ('Denmark'),
+        ('Djibouti'),
+        ('Dominica'),
+        ('Dominican Republic'),
+        ('East Timor'),
+        ('Ecuador'),
+        ('Egypt'),
+        ('El Salvador'),
+        ('Equatorial Guinea'),
+        ('Eritrea'),
+        ('Estonia'),
+        ('Ethiopia'),
+        ('Falkland Islands'),
+        ('Faroe Islands'),
+        ('Fiji Islands'),
+        ('Finland'),
+        ('France'),
+        ('French Guiana'),
+        ('French Polynesia'),
+        ('French Southern territories'),
+        ('Gabon'),
+        ('Gambia'),
+        ('Georgia'),
+        ('Germany'),
+        ('Ghana'),
+        ('Gibraltar'),
+        ('Greece'),
+        ('Greenland'),
+        ('Grenada'),
+        ('Guadeloupe'),
+        ('Guam'),
+        ('Guatemala'),
+        ('Guinea'),
+        ('Guinea-Bissau'),
+        ('Guyana'),
+        ('Haiti'),
+        ('Heard Island and McDonald Islands'),
+        ('Holy See (Vatican City State)'),
+        ('Honduras'),
+        ('Hong Kong'),
+        ('Hungary'),
+        ('Iceland'),
+        ('India'),
+        ('Indonesia'),
+        ('Iran'),
+        ('Iraq'),
+        ('Ireland'),
+        ('Israel'),
+        ('Italy'),
+        ('Jamaica'),
+        ('Japan'),
+        ('Jordan'),
+        ('Kazakstan'),
+        ('Kenya'),
+        ( 'Kiribati'),
+        ('Kuwait'),
+        ('Kyrgyzstan'),
+        ('Laos'),
+        ('Latvia'),
+        ('Lebanon'),
+        ('Lesotho'),
+        ('Liberia'),
+        ('Libyan Arab Jamahiriya'),
+        ('Liechtenstein'),
+        ('Lithuania'),
+        ('Luxembourg'),
+        ('Macao'),
+        ('Macedonia'),
+        ('Madagascar'),
+        ('Malawi'),
+        ('Malaysia'),
+        ('Maldives'),
+        ('Mali'),
+        ('Malta'),
+        ('Marshall Islands'),
+        ('Martinique'),
+        ('Mauritania'),
+        ('Mauritius'),
+        ('Mayotte'),
+        ('Mexico'),
+        ('Micronesia, Federated States of'),
+        ('Moldova'),
+        ('Monaco'),
+        ('Mongolia'),
+        ('Montserrat'),
+        ('Morocco'),
+        ('Mozambique'),
+        ('Myanmar'),
+        ('Namibia'),
+        ('Nauru'),
+        ('Nepal'),
+        ('Netherlands'),
+        ('Netherlands Antilles'),
+        ('New Caledonia'),
+        ('New Zealand'),
+        ('Nicaragua'),
+        ('Niger'),
+        ('Nigeria'),
+        ('Niue'),
+        ('Norfolk Island'),
+        ('North Korea'),
+        ('Northern Mariana Islands'),
+        ('Norway'),
+        ('Oman'),
+        ('Pakistan'),
+        ('Palau'),
+        ('Palestine'),
+        ('Panama'),
+        ('Papua New Guinea'),
+        ('Paraguay'),
+        ('Peru'),
+        ('Philippines'),
+        ('Pitcairn'),
+        ('Poland'),
+        ('Portugal'),
+        ('Puerto Rico'),
+        ('Qatar'),
+        ('Réunion'),
+        ('Romania'),
+        ('Russian Federation'),
+        ('Rwanda'),
+        ('Saint Helena'),
+        ('Saint Kitts and Nevis'),
+        ('Saint Lucia'),
+        ('Saint Pierre and Miquelon'),
+        ('Saint Vincent and the Grenadines'),
+        ('Samoa'),
+        ('San Marino'),
+        ('Sao Tome and Principe'),
+        ('Saudi Arabia'),
+        ('Senegal'),
+        ('Seychelles'),
+        ('Sierra Leone'),
+        ('Singapore'),
+        ('Slovakia'),
+        ('Slovenia'),
+        ('Solomon Islands'),
+        ('Somalia'),
+        ('South Africa'),
+        ('South Georgia and the South Sandwich Islands'),
+        ('South Korea'),
+        ('Spain'),
+        ('Sri Lanka'),
+        ('Sudan'),
+        ('Suriname'),
+        ('Svalbard and Jan Mayen'),
+        ('Swaziland'),
+        ('Sweden'),
+        ('Switzerland'),
+        ('Syria'),
+        ('Taiwan'),
+        ('Tajikistan'),
+        ('Tanzania'),
+        ('Thailand'),
+        ('Togo'),
+        ('Tokelau'),
+        ('Tonga'),
+        ('Trinidad and Tobago'),
+        ('Tunisia'),
+        ('Turkey'),
+        ('Turkmenistan'),
+        ('Turks and Caicos Islands'),
+        ('Tuvalu'),
+        ('Uganda'),
+        ('Ukraine'),
+        ('United Arab Emirates'),
+        ('United Kingdom'),
+        ('United States'),
+        ('United States Minor Outlying Islands'),
+        ('Uruguay'),
+        ('Uzbekistan'),
+        ('Vanuatu'),
+        ('Venezuela'),
+        ('Vietnam'),
+        ('Virgin Islands, British'),
+        ('Virgin Islands, U.S.'),
+        ('Wallis and Futuna'),
+        ('Western Sahara'),
+        ('Yemen'),
+        ('Yugoslavia'),
+        ('Zambia'),
+        ('Zimbabwe')
+  ");
+}
+    
+/**
+ * Implementation of hook_uninstall()
+ */
+function job_posting_uninstall() {
+  db_query("DROP TABLE {job_posting}");
+  db_query("DROP TABLE {job_posting_country}");
+  // do additional cleanup by removing any remaining module-related node content
+  if (db_result(db_query("SELECT COUNT(*) FROM {node} WHERE type = 'job_posting'"))) {
+    // get all nids of type 'job_posting'
+    $sql = "SELECT nid FROM {node} WHERE type = 'job_posting'";
+    $result = db_query(db_rewrite_sql($sql));
+    while ($data = db_fetch_object($result)) {
+      // use separate delete queries for ANSI compatibility even
+      // though mysql supports multi-table deletes
+      db_query("DELETE FROM {node} WHERE nid = %d", $data->nid);
+      db_query("DELETE FROM {node_revisions} WHERE nid = %d", $data->nid);
+      db_query("DELETE FROM {node_comment_statistics} WHERE nid = %d", $data->nid);
+    }
+  }
+  // remove module-specific vars from variables table
+  variable_del('job_posting_reference_prefix');
+  variable_del('job_posting_block_num_posts');
+  variable_del('job_posting_sort_order');
+  variable_del('job_posting_limit_per_page');
+}
+
+/**
+ * Implementation of hook_update_n()
+ */
+function job_posting_update_1() {
+  $ret = array();
+  switch ($GLOBALS['db_type']) {
+    case 'mysql':
+    case 'mysqli':
+      $ret[] = update_sql('ALTER TABLE {job_posting} ADD COLUMN applink tinyint(1) UNSIGNED NOT NULL DEFAULT 1');
+      break;
+    case 'pgsql':
+      $ret[] = db_add_column($ret, 'job_posting', 'applink', 'boolean', array('not null' => TRUE, 'default' => 1));
+      break;
+  }
+  return $ret;
+}

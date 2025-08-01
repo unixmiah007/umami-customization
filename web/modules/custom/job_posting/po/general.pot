@@ -1,0 +1,433 @@
+# $Id: general.pot,v 1.4.2.2 2008/07/09 14:58:25 gmarus Exp $
+#
+# LANGUAGE translation of Drupal (general)
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+# Generated from files:
+#  job_posting.module: n/a
+#  job_posting.info: n/a
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2008-07-09 07:34-0700\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: job_posting.module:38 job_posting.info:0
+msgid "Job Posting"
+msgstr ""
+
+#: job_posting.module:42
+msgid "Create a job posting announcement."
+msgstr ""
+
+#: job_posting.module:46
+msgid "Position"
+msgstr ""
+
+#: job_posting.module:50
+msgid "Description"
+msgstr ""
+
+#: job_posting.module:121;882;910
+msgid "Current jobs"
+msgstr ""
+
+#: job_posting.module:128
+msgid "Job posting settings"
+msgstr ""
+
+#: job_posting.module:141;992
+msgid "Submit an application"
+msgstr ""
+
+#: job_posting.module:164
+msgid "Job reference number prefix"
+msgstr ""
+
+#: job_posting.module:165
+msgid "Enter a text string to be used as a prefix for identifying\r\n      each job posting. The full reference id is a combination of this prefix and\r\n      the job posting node id number (e.g. JOB33)."
+msgstr ""
+
+#: job_posting.module:174
+msgid "Job posting sort order"
+msgstr ""
+
+#: job_posting.module:175
+msgid "Choose whether you want job posting lists sorted by\r\n      the newest first or oldest first."
+msgstr ""
+
+#: job_posting.module:177
+msgid "Newest first"
+msgstr ""
+
+#: job_posting.module:177
+msgid "Oldest first"
+msgstr ""
+
+#: job_posting.module:184
+msgid "Job posting summaries per page"
+msgstr ""
+
+#: job_posting.module:185
+msgid "Enter the number of job posting summaries to show on the\r\n      job listing pages."
+msgstr ""
+
+#: job_posting.module:192
+msgid "Save"
+msgstr ""
+
+#: job_posting.module:205
+msgid "Per page limit must be a number greater than zero."
+msgstr ""
+
+#: job_posting.module:210
+msgid "Reference prefix must be an alphabetic string."
+msgstr ""
+
+#: job_posting.module:226
+msgid "Settings have been saved."
+msgstr ""
+
+#: job_posting.module:241
+msgid "--"
+msgstr ""
+
+#: job_posting.module:265
+msgid "Required"
+msgstr ""
+
+#: job_posting.module:266
+msgid "These fields are required and comprise the minimum\r\n      information needed to handle job posting display and processing."
+msgstr ""
+
+#: job_posting.module:278
+msgid "Provide the job title or position"
+msgstr ""
+
+#: job_posting.module:297
+msgid "Provide detailed description for this job posting"
+msgstr ""
+
+#: job_posting.module:312
+msgid "Email address"
+msgstr ""
+
+#: job_posting.module:313
+msgid "Provide a valid employer email address. This address \r\n      is not displayed in postings but is used as the destination address for\r\n      job application processing so it must be valid."
+msgstr ""
+
+#: job_posting.module:323
+msgid "Application processing"
+msgstr ""
+
+#: job_posting.module:324
+msgid "Choose whether you want job application processing\r\n      to be enabled for this job posting. Enabled nodes provide applicants\r\n      with a link for applying to a particular job by email. Pick disabled if\r\n      you'd prefer to provide the posting as 'information only'."
+msgstr ""
+
+#: job_posting.module:328
+msgid "Enabled"
+msgstr ""
+
+#: job_posting.module:328
+msgid "Disabled"
+msgstr ""
+
+#: job_posting.module:335
+msgid "Expires"
+msgstr ""
+
+#: job_posting.module:336
+msgid "Choose whether you want this job posting to have an\r\n      application deadline associated with it. Expiring nodes are automatically \r\n      de-activated and purged from display views once the specified deadline \r\n      passes. Pick false if you want this posting to remain active until manually \r\n      removed."
+msgstr ""
+
+#: job_posting.module:341
+msgid "True"
+msgstr ""
+
+#: job_posting.module:341
+msgid "False"
+msgstr ""
+
+#: job_posting.module:348
+msgid "Application deadline"
+msgstr ""
+
+#: job_posting.module:349
+msgid "Set an application deadline for this posting, unless\r\n      you chose 'false' for the 'expires' field listed above (in which case\r\n      these fields are ignored). This value is used to determine the amount \r\n      of time remaining before the posting will be removed from list/block views \r\n      and hence, no longer eligible for job application processing."
+msgstr ""
+
+#: job_posting.module:358
+msgid "Deadline date"
+msgstr ""
+
+#: job_posting.module:359
+msgid "Set the deadline date."
+msgstr ""
+
+#: job_posting.module:381
+msgid "Deadline hour"
+msgstr ""
+
+#: job_posting.module:382
+msgid "Set the deadline hour of day."
+msgstr ""
+
+#: job_posting.module:394
+msgid "Optional"
+msgstr ""
+
+#: job_posting.module:395
+msgid "These fields are optional and not needed for application\r\n      processing. Any empty fields will be omitted from display."
+msgstr ""
+
+#: job_posting.module:401
+msgid "Location"
+msgstr ""
+
+#: job_posting.module:402
+msgid "The geographical location associated with this job posting."
+msgstr ""
+
+#: job_posting.module:409
+msgid "City"
+msgstr ""
+
+#: job_posting.module:411
+msgid "Provide the city location for this job posting"
+msgstr ""
+
+#: job_posting.module:422
+msgid "State/Province"
+msgstr ""
+
+#: job_posting.module:423
+msgid "Provide the state or province location for this job posting"
+msgstr ""
+
+#: job_posting.module:430
+msgid "Country"
+msgstr ""
+
+#: job_posting.module:431
+msgid "Select the country location for this job posting"
+msgstr ""
+
+#: job_posting.module:439
+msgid "Employer"
+msgstr ""
+
+#: job_posting.module:440
+msgid "The person or organization sponsoring this job posting."
+msgstr ""
+
+#: job_posting.module:445
+msgid "Name"
+msgstr ""
+
+#: job_posting.module:446
+msgid "Enter the employer or organization name or leave blank\r\n      if the site only supports its own job listings"
+msgstr ""
+
+#: job_posting.module:454
+msgid "Website url"
+msgstr ""
+
+#: job_posting.module:455
+msgid "Supply a valid website url for the employer"
+msgstr ""
+
+#: job_posting.module:462
+msgid "Contact person"
+msgstr ""
+
+#: job_posting.module:463
+msgid "Supply the name of the employer contact person \r\n      related to the job posting"
+msgstr ""
+
+#: job_posting.module:486
+msgid "Deadline date must be set \r\n        for some time in the future."
+msgstr ""
+
+#: job_posting.module:496
+msgid "Deadline hour must be set \r\n        for some time in the future."
+msgstr ""
+
+#: job_posting.module:503
+msgid "That email address does not \r\n        appear to be valid."
+msgstr ""
+
+#: job_posting.module:510
+msgid "The website address you provided must be in\r\n        proper url format (e.g. http://www.example.com)"
+msgstr ""
+
+#: job_posting.module:560
+msgid "The application deadline for this job posting has passed. \r\n        Although you can still view the information no new applications for\r\n        this job are currently being accepted."
+msgstr ""
+
+#: job_posting.module:599
+msgid "Title"
+msgstr ""
+
+#: job_posting.module:600
+msgid "@title (@reference)"
+msgstr ""
+
+#: job_posting.module:605
+msgid "Applicant"
+msgstr ""
+
+#: job_posting.module:611
+msgid "Cover letter"
+msgstr ""
+
+#: job_posting.module:612
+msgid "@coverletter"
+msgstr ""
+
+#: job_posting.module:615
+msgid "Enter your introductory covering letter."
+msgstr ""
+
+#: job_posting.module:621
+msgid "Attach resume"
+msgstr ""
+
+#: job_posting.module:622
+msgid "Choose a resume file to upload along with your \r\n      covering letter. The attached file can only use the following \r\n      extensions (txt doc pdf) and must be less than 1MB in size."
+msgstr ""
+
+#: job_posting.module:627
+msgid "Send"
+msgstr ""
+
+#: job_posting.module:669
+msgid "That file exceeds 1M in size."
+msgstr ""
+
+#: job_posting.module:672
+msgid "That file is empty."
+msgstr ""
+
+#: job_posting.module:678
+msgid "Only the following file extensions are permitted: txt pdf doc"
+msgstr ""
+
+#: job_posting.module:697;754
+msgid "!message"
+msgstr ""
+
+#: job_posting.module:700
+msgid "!subject"
+msgstr ""
+
+#: job_posting.module:728
+msgid "Your application has been submitted. Thank you."
+msgstr ""
+
+#: job_posting.module:732
+msgid "A confirmation message has been sent to "
+msgstr ""
+
+#: job_posting.module:888
+msgid "Number of job postings to display"
+msgstr ""
+
+#: job_posting.module:915;937
+msgid "No job postings to display"
+msgstr ""
+
+#: job_posting.module:980
+msgid "CLOSED"
+msgstr ""
+
+#: job_posting.module:999
+msgid "<a href=\"@login\">Login</a> or <a href=\"@register\">register</a> to submit an application"
+msgstr ""
+
+#: job_posting.module:1005
+msgid "<a href=\"@login\">Login</a> to submit an application"
+msgstr ""
+
+#: job_posting.module:1017
+msgid "Reference: "
+msgstr ""
+
+#: job_posting.module:1020
+msgid "Location: "
+msgstr ""
+
+#: job_posting.module:1024
+msgid "Employer: "
+msgstr ""
+
+#: job_posting.module:1028
+msgid "Application deadline: "
+msgstr ""
+
+#: job_posting.module:1035
+msgid "Contact: "
+msgstr ""
+
+#: job_posting.module:1039
+msgid "Url: "
+msgstr ""
+
+#: job_posting.module:1064
+msgid "More jobs"
+msgstr ""
+
+#: job_posting.module:1064
+msgid "View more job postings"
+msgstr ""
+
+#: job_posting.module:1177
+msgid "1 week "
+msgid_plural "@count weeks "
+msgstr[0] ""
+msgstr[1] ""
+
+#: job_posting.module:1181
+msgid " 1 day "
+msgid_plural " @count days "
+msgstr[0] ""
+msgstr[1] ""
+
+#: job_posting.module:1185
+msgid " 1 hour "
+msgid_plural " @count hours "
+msgstr[0] ""
+msgstr[1] ""
+
+#: job_posting.module:1189
+msgid " 1 minute"
+msgid_plural " @count minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: job_posting.module:71
+msgid "create job posting"
+msgstr ""
+
+#: job_posting.module:73
+msgid "edit job posting"
+msgstr ""
+
+#: job_posting.module:75
+msgid "edit own job posting"
+msgstr ""
+
+#: job_posting.module:0
+msgid "job_posting"
+msgstr ""
+
+#: job_posting.info:0
+msgid "Lightweight module for the creation of job posting nodes and basic job application processing"
+msgstr ""
+
